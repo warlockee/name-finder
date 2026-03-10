@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "name-finder"
+version = "0.1.0"
+description = "AI-powered domain name finder with WHOIS availability checking"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.39.0",
+    "google-genai>=1.0.0",
+    "python-whois>=0.9.4",
+    "rich>=13.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+name-finder = "name_finder.main:main"
